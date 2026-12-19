@@ -1,20 +1,18 @@
 class Solution {
 public:
     vector<int> findMissingElements(vector<int>& nums) {
-        int max = *max_element(nums.begin() , nums.end());
         int min = *min_element(nums.begin() , nums.end());
-        set<int> st;
-        cout<<min<<" "<<max;
-        for(int i=min;i<=max;i++){
-            st.insert(i);
+        int max = *max_element(nums.begin() , nums.end());
+        vector<bool> arr(max - min+1 , false);
+        for(auto it:nums){
+            arr[it-min] = true;
         }
-
-        for(int i=0;i<nums.size();i++){
-            if(st.find(nums[i]) != st.end()){
-                st.erase(nums[i]);
+        vector<int> v;
+        for(int i=0;i<max-min+1;i++){
+            if(arr[i] == false){
+                v.push_back(i+min);
             }
         }
-        vector<int> v(st.begin() , st.end());
         return v;
     }
 };
