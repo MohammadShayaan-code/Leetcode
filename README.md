@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0015-3sum) |
+| [0035-search-insert-position](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0268-missing-number) |
 | [3731-find-missing-elements](https://github.com/MohammadShayaan-code/Leetcode/tree/master/3731-find-missing-elements) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0367-valid-perfect-square) |
