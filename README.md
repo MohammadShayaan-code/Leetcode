@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MohammadShayaan-code/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/MohammadShayaan-code/Leetcode/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0242-valid-anagram) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MohammadShayaan-code/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MohammadShayaan-code/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3731-find-missing-elements](https://github.com/MohammadShayaan-code/Leetcode/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
@@ -153,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/MohammadShayaan-code/Leetcode/tree/master/0278-first-bad-version) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MohammadShayaan-code/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
